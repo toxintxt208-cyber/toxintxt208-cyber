@@ -6,7 +6,7 @@ Desarrollo sitios web interactivos y herramientas de automatización en Python. 
 
 | Proyecto | Qué puedes explorar |
 | --- | --- |
-| **Portafolio web** | Ocho demos hechas con HTML, CSS y JavaScript, entre ellas un panel con filtros por fecha, una tienda con carrito y un catálogo que permite comparar productos. [Ver código](https://github.com/toxintxt208-cyber/ToxinTxT.github.io-miproyecto) |
+| **Portafolio web** | Ocho demos hechas con HTML, CSS y JavaScript, entre ellas un panel con filtros por fecha, una tienda con carrito y un catálogo que permite comparar productos. [Visitar portafolio actual](https://toxintxt208-cyber.github.io/) · [Ver código](https://github.com/toxintxt208-cyber/toxintxt208-cyber.github.io) |
 | **Smart File Organizer** | Aplicación de escritorio en Python para Windows que clasifica archivos por extensión y registra los movimientos. [Ver repositorio](https://github.com/toxintxt208-cyber/Smart-File-Organizer) |
 
 ## Tecnologías y herramientas
